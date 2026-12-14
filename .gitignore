@@ -1,0 +1,10 @@
+# Visual Studio state and generated build output
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exe
+*.dll
